@@ -1,0 +1,26 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <script>
+        let letter = "Welcome to the world";
+        let findletter = prompt("Tìm chữ cái");
+        let found = false;
+        for (i = 0; i <= letter.length; i++) {
+            if (letter[i] === findletter) {
+                found = true;
+                break;
+            }
+        }
+        if (found) {
+            alert("Tồn tại từ tìm kiếm");
+        } else {
+            alert("Không tồn tại từ tìm kiếm");
+        }
+    </script>
+</body>
+</html>
